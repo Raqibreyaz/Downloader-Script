@@ -1,0 +1,46 @@
+{
+  "// ─── HOW TO USE ───────────────────────────────────────────────": "",
+  "// Copy this file to config.json and edit your values.": "",
+  "// Remove all comment keys (lines starting with //) before using.": "",
+
+  "// ─── URLS ─────────────────────────────────────────────────────": "",
+  "// Individual video/audio URLs to download": "",
+  "urls": [
+    "https://youtube.com/watch?v=VIDEO_ID_1",
+    "https://youtube.com/watch?v=VIDEO_ID_2"
+  ],
+
+  "// ─── PLAYLISTS ───────────────────────────────────────────────": "",
+  "// Download specific ranges from playlists": "",
+  "playlists": [
+    {
+      "url": "https://youtube.com/playlist?list=YOUR_PLAYLIST_ID",
+      "start": 1,
+      "end": 30
+    }
+  ],
+
+  "// ─── QUALITY ─────────────────────────────────────────────────": "",
+  "// Pick one: 360, 480, 720, 1080, 1440, 2160, best": "",
+  "quality": "1080",
+
+  "// ─── OUTPUT ───────────────────────────────────────────────────": "",
+  "// Directory where files are saved": "",
+  "outputDir": "./downloads",
+
+  "// ─── PERFORMANCE ─────────────────────────────────────────────": "",
+  "// Simultaneous downloads (1-5 recommended)": "",
+  "concurrentDownloads": 3,
+
+  "// Retry attempts per failed download": "",
+  "retries": 2,
+
+  "// ─── MODE ─────────────────────────────────────────────────────": "",
+  "// true = download audio only (mp3), false = video (mp4)": "",
+  "audioOnly": false,
+
+  "// ─── COOKIES ───────────────────────────────────────────────────": "",
+  "// Use browser cookies to bypass rate limits (429 errors)": "",
+  "// Options: chrome, firefox, edge, brave, opera, vivaldi, safari": "",
+  "cookiesFrom": "chrome"
+}
